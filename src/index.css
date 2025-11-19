@@ -1,0 +1,214 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===== Hero Section ===== */
+.hero-section {
+  @apply relative h-screen w-full flex flex-col items-center justify-center overflow-hidden transition-colors duration-500;
+  background: linear-gradient(to bottom right, #ffffff, #f0f4ff);
+  /* light mode: white to light blue gradient */
+}
+
+.dark .hero-section {
+  background: linear-gradient(to bottom right, #1e293b, #334155, #1e293b);
+}
+
+/* Circles */
+.hero-circle-red {
+  @apply absolute w-[600px] h-[600px] rounded-full blur-3xl left-[-200px] top-[-100px];
+  background-color: #2563eb;
+  /* changed to blue for light mode */
+}
+
+.dark .hero-circle-red {
+  background-color: #3b82f6;
+}
+
+.hero-circle-green {
+  @apply absolute w-[600px] h-[600px] rounded-full blur-3xl right-[-200px] bottom-[-100px];
+  background-color: #60a5fa;
+  /* soft blue accent */
+}
+
+.dark .hero-circle-green {
+  background-color: #7c3aed;
+}
+
+/* Titles */
+.hero-title {
+  color: #1e293b;
+  /* darker gray/blue instead of pastel */
+  @apply text-6xl md:text-7xl font-bold drop-shadow-lg text-center;
+}
+
+.dark .hero-title {
+  color: #ffffff;
+}
+
+.hero-title span {
+  color: #2563eb;
+  /* primary blue accent */
+}
+
+.dark .hero-title span {
+  color: #60a5fa;
+}
+
+.hero-subtitle {
+  color: #1e293b;
+  @apply text-3xl md:text-4xl mt-6 text-center;
+}
+
+.dark .hero-subtitle {
+  color: #d1d5db;
+}
+
+.hero-subsubtitle {
+  color: #334155;
+  @apply text-xl md:text-2xl mt-2 text-center;
+}
+
+.dark .hero-subsubtitle {
+  color: #9ca3af;
+}
+
+/* Buttons container */
+.hero-buttons {
+  @apply mt-12 flex flex-col sm:flex-row justify-center items-center gap-4 sm:gap-6;
+}
+
+.btn-primary {
+  @apply px-6 py-3 font-medium rounded-xl shadow-lg transition;
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+.dark .btn-primary {
+  background-color: #3b82f6;
+  color: #ffffff;
+}
+
+.btn-secondary {
+  @apply px-6 py-3 font-medium rounded-xl shadow-lg transition border;
+  border-color: #2563eb;
+  color: #2563eb;
+  background-color: transparent;
+}
+
+.dark .btn-secondary {
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+/* Toggle button */
+.toggle-mode {
+  @apply px-4 py-2 border rounded-lg text-sm font-medium transition mt-12;
+  border-color: #2563eb;
+  color: #2563eb;
+  background-color: transparent;
+}
+
+.toggle-mode:hover {
+  background-color: #e0e7ff;
+}
+
+.dark .toggle-mode {
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+.dark .toggle-mode:hover {
+  background-color: #ffffff1a;
+}
+
+/* ===== Projects Section ===== */
+.projects-section {
+  @apply w-full transition-colors duration-500;
+  background-color: #f8fafc;
+  /* light neutral */
+}
+
+.dark .projects-section {
+  background-color: #1e293b;
+}
+
+.project-card {
+  @apply bg-white dark:bg-slate-800 text-gray-900 dark:text-white flex flex-col justify-center transition-colors duration-500;
+}
+
+.project-card:hover {
+  @apply shadow-2xl scale-105;
+}
+
+.project-title {
+  @apply font-bold drop-shadow-lg;
+}
+
+.project-detail {
+  @apply mt-4;
+}
+
+/* ===== Contact Section ===== */
+.contact-section {
+  @apply w-full transition-colors duration-500;
+  background-color: #f8fafc;
+}
+
+.dark .contact-section {
+  background-color: #1e293b;
+}
+
+.contact-title {
+  @apply text-4xl md:text-5xl font-bold mb-2 text-center transition-colors duration-500;
+  color: #1e293b;
+}
+
+.dark .contact-title {
+  color: #ffffff;
+}
+
+.contact-subtitle {
+  @apply text-lg md:text-xl text-center mb-8 transition-colors duration-500;
+  color: #334155;
+}
+
+.dark .contact-subtitle {
+  color: #d1d5db;
+}
+
+.contact-details {
+  @apply flex flex-wrap justify-center gap-12;
+}
+
+.contact-item {
+  @apply flex items-center gap-4 text-lg md:text-xl transition-colors duration-500 min-w-[300px];
+  color: #1e293b;
+}
+
+.dark .contact-item {
+  color: #ffffff;
+}
+
+.contact-icon {
+  @apply text-blue-600 transition-colors duration-500;
+}
+
+.dark .contact-icon {
+  @apply text-blue-400;
+}
+
+/* ===== Images ===== */
+.expanded-images {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.expanded-img {
+  max-width: 100%;
+  /* change this value if needed */
+  object-fit: scale-down;
+  border-radius: 2px;
+  margin: 1 1;
+  /* centers the image */
+}
